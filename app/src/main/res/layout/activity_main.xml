@@ -53,7 +53,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:textColor="@color/ciemnyZielony"
-        android:text="Który obraz wyświetlić?" />
+        android:text="Który obraz wyświetlić?"
+        android:textSize="15dp"/>
 
     <EditText
         android:id="@+id/editTextNumber2"
@@ -75,7 +76,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:textColor="@color/ciemnyZielony"
-
+            android:textSize="15dp"
             android:text="Tło niebieskie?" />
 
     </LinearLayout>
